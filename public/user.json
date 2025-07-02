@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "title": "Freelance Web Developer",
+    "testimonial": "This platform helped me land three new clients in my first week! Super easy to use.",
+    "photo": "https://i.ibb.co/gMBWQ2Qq/images-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mark Davis",
+    "title": "Small Business Owner",
+    "testimonial": "Finding reliable freelancers used to be hard. Now I just post a task and get bids within minutes!",
+    "photo": "https://i.ibb.co/FkkVPp91/download-1.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Priya Mehta",
+    "title": "Content Writer",
+    "testimonial": "The bidding system makes it easy to find work that matches my skills and budget.",
+    "photo": "https://i.ibb.co/hR0SXG2H/download-2.jpg"
+  },
+  {
+    "id": 4,
+    "name": "David Park",
+    "title": "Marketing Consultant",
+    "testimonial": "Impressed by the quality of freelancers here. It’s now my go-to place for outsourcing tasks.",
+    "photo": "https://i.ibb.co/GQcDm81n/images-2.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Lina Rodriguez",
+    "title": "UI/UX Designer",
+    "testimonial": "Posting tasks is super intuitive, and I’ve already completed multiple gigs with great reviews.",
+    "photo": "https://i.ibb.co/8LNgQRdy/Lina-Rodriguez.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Noah Kim",
+    "title": "SEO Specialist",
+    "testimonial": "Smooth experience from posting a task to receiving high-quality bids. Love the simple interface!",
+    "photo": "https://i.ibb.co/DfvRmJxY/Noah-Kim.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Sara Ahmed",
+    "title": "eCommerce Store Owner",
+    "testimonial": "I’ve tried many platforms, but none were as straightforward and fast as this one.",
+    "photo": "https://i.ibb.co/qMp9v3h9/Sara-Ahmed.jpg"
+  },
+  {
+    "id": 8,
+    "name": "James Wu",
+    "title": "Mobile App Developer",
+    "testimonial": "t’s an ideal platform for freelancers like me looking to fill schedule gaps with quality work",
+    "photo": "https://i.ibb.co/kF2GCWy/James-Wu.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Fatima Khan",
+    "title": "Digital Artist",
+    "testimonial": "Clients here truly value creative work. I’ve had repeat commissions within the first month!",
+    "photo": "https://i.ibb.co/h1Wb3yZx/Fatima-Khan.jpg"
+  }
+]

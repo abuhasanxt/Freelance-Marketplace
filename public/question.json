@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "How do i post a task",
+    "answer": "After logging in, simply click on the Add Task button in the navigation bar. You’ll be taken to a form where you can enter the task title, description, category, deadline, and budget. Your name and email will be auto-filled from your profile. Once submitted, your task will be visible on the Browse Tasks page for freelancers to bid on."
+  },
+  {
+    "id": 2,
+    "question": "Is there any cost to use this platform?",
+    "answer": "No, the platform is completely free to use. You can post tasks, browse listings, and bid on tasks without paying any fee. In the future, we may introduce premium features or verified accounts, but basic usage will always remain free."
+  },
+  {
+    "id": 3,
+    "question": "What happens after I submit a bid",
+    "answer": "Your bid is stored in the database and linked to the task. The task poster will see your bid count and may review your profile, task history, and credentials before deciding to contact or hire you. There is currently no in-app messaging, so make sure your bid includes clear details."
+  },
+  {
+    "id": 4,
+    "question": "Can I update or delete my posted task?",
+    "answer": "Yes. Navigate to the My Posted Tasks page. Each task you have posted will have Update  and Delete buttons. You can edit any of the details, except your name and email. Deleting a task will prompt a confirmation to prevent accidental deletion."
+  },
+  {
+    "id": 5,
+    "question": "Why do I need to log in to access some pages?",
+    "answer": "To protect your personal data and ensure only authenticated users can add or manage tasks, certain routes (e.g., Add Task, My Posted Tasks, Task Details) are private. This also helps prevent spam or malicious submissions."
+  },
+  {
+    "id": 6,
+    "question": "Is my personal data secure?",
+    "answer": "Yes. We use Firebase Authentication for secure login and registration. Your credentials are never stored directly on our servers. Also, sensitive backend configurations (like database URLs or API keys) are stored in `.env` files to prevent exposure.                   We do not share your email or photoURL with third parties, and all task data is protected by access control."
+  },
+  {
+    "id": 7,
+    "question": "Can I use a social login like Google?",
+    "answer": "Absolutely! Both login and registration pages allow you to sign in using your Google account. It simplifies the process by auto-filling your name, email, and profile photo, saving you time."
+  },
+  {
+    "id": 8,
+    "question": "How can i see who did on my task?",
+    "answer": "On the My Posted Tasks page, each task has a Bids button. Clicking it will show the number of bids received. This helps you track engagement and choose the best freelancer for the job."
+  }
+]

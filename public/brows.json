@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Edit Product Photos for Online Store",
+    "description": "We have 80 product photos that need editing for our e-commerce site. Tasks include background removal, color correction, and ensuring consistent light...",
+    "category": "Graphic Design",
+    "deadline": "2025-06-16",
+    "budget": 340,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+  },
+  {
+    "id": 2,
+    "title": "SEO Audit and Recommendations",
+    "description": "We need a comprehensive SEO audit of our website. This includes on-page SEO, site structure, backlinks, and technical performance. You’ll deliver a PD...",
+    "category": "SEO",
+    "deadline": "2025-06-18",
+    "budget": 350,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+  }
+]

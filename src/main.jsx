@@ -1,0 +1,58 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App.jsx";
+import { createBrowserRouter, RouterProvider } from "react-router";
+import Root from "./Layout/Root.jsx";
+import Error from "./Components/Error/Error.jsx";
+import Home from "./Components/Home/Home.jsx";
+import AddTask from "./Components/AddTask/AddTask.jsx";
+import BrawsTask from "./Components/BrawsTask/BrawsTask.jsx";
+import PostTask from "./Components/PostTask/PostTask.jsx";
+import Login from "./Components/Login/Login.jsx";
+import SignUp from "./Components/SignUp/SignUp.jsx";
+import Details from "./Components/Details/Details.jsx";
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    Component: Root,
+    errorElement: <Error></Error>,
+    children: [
+      {
+        index: true,
+        Component: Home,
+      },
+      {
+        path: "addTask",
+        Component: AddTask,
+      },
+      {
+        path: "brows",
+        Component: BrawsTask,
+      },
+      {
+        path: "myPostedTasks",
+        Component: PostTask,
+      },
+      {
+        path: "login",
+        Component: Login,
+      },
+      {
+        path:'signUp',
+        Component:SignUp
+      },
+      {
+        path:'details',
+        Component:Details
+      }
+    ],
+  },
+]);
+
+createRoot(document.getElementById("root")).render(
+  <StrictMode>
+    <RouterProvider router={router} />
+  </StrictMode>
+);
