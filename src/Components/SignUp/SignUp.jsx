@@ -1,7 +1,28 @@
-import React from "react";
+import React, { use } from "react";
 import { FcGoogle } from "react-icons/fc";
 import { Link } from "react-router-dom";
+import { AuthContext } from "../../Context/AuthContext";
+
 const SignUp = () => {
+  const { createUser } = use(AuthContext);
+
+  const handleSignUp = (e) => {
+    e.preventDefault();
+    const name = e.target.name.value;
+    const email = e.target.email.value;
+    const photo = e.target.photo.value;
+    const password = e.target.password.value;
+    console.log(name, email, photo, password);
+    // createUser
+
+    createUser(email, password)
+      .then((result) => {
+        console.log(result);
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
   return (
     <div className="min-h-screen mt-10 bg-gray-200 flex items-center justify-center px-4">
       <div className="bg-white p-8 rounded-2xl shadow-xl w-full max-w-sm">
@@ -9,11 +30,11 @@ const SignUp = () => {
           Create an Account
         </h2>
 
-        <form className="fieldset text-xl">
+        <form onSubmit={handleSignUp} className="fieldset text-xl">
           <label className="label">Name</label>
           <input
             type="text"
-            name="Name"
+            name="name"
             placeholder="Your name"
             className="w-full border border-gray-300 rounded-full px-4 py-2 focus:outline-none"
             required
@@ -39,6 +60,8 @@ const SignUp = () => {
           <input
             type="password"
             name="password"
+            pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{6,}$"
+            title="Password must be at least 6 characters and include uppercase, lowercase, and a number."
             placeholder="Your password"
             className="w-full border border-gray-300 rounded-full px-4 py-2 focus:outline-none"
             required

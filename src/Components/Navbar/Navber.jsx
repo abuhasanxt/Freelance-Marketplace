@@ -65,14 +65,17 @@
 
 // export default Navber;
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, use } from "react";
 import logo from "./../../assets/download.jpg";
 import { NavLink } from "react-router-dom";
 import "./navBar.css";
 import { Link } from "react-router";
+import { AuthContext } from "../../Context/AuthContext";
 
 const Navber = () => {
   const [darkMode, setDarkMode] = useState(false);
+  const userInfo=use(AuthContext)
+  console.log("nav",userInfo);
 
   // ✅ On first load, check localStorage for saved theme
   useEffect(() => {

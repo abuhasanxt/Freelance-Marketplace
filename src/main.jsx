@@ -12,6 +12,7 @@ import PostTask from "./Components/PostTask/PostTask.jsx";
 import Login from "./Components/Login/Login.jsx";
 import SignUp from "./Components/SignUp/SignUp.jsx";
 import Details from "./Components/Details/Details.jsx";
+import AuthProvider from "./Context/AuthProvider.jsx";
 
 const router = createBrowserRouter([
   {
@@ -40,19 +41,21 @@ const router = createBrowserRouter([
         Component: Login,
       },
       {
-        path:'signUp',
-        Component:SignUp
+        path: "signUp",
+        Component: SignUp,
       },
       {
-        path:'brows/:id',
-        Component:Details
-      }
+        path: "brows/:id",
+        Component: Details,
+      },
     ],
   },
 ]);
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <AuthProvider>
+      <RouterProvider router={router} />
+    </AuthProvider>
   </StrictMode>
 );
