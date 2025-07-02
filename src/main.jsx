@@ -44,7 +44,7 @@ const router = createBrowserRouter([
         Component:SignUp
       },
       {
-        path:'details',
+        path:'brows/:id',
         Component:Details
       }
     ],

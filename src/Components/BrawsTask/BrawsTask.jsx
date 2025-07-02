@@ -1,5 +1,5 @@
 import React, { Suspense } from "react";
-import data from '../../../public/feature.json'
+import data from '../../../public/brows.json'
 import Brows from "../Brows/Brows";
 const BrawsTask = () => {
   return (

@@ -6,7 +6,8 @@
     "category": "Graphic Design",
     "deadline": "2025-06-16",
     "budget": 340,
-    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid": 3
   },
   {
     "id": 2,
@@ -15,6 +16,160 @@
     "category": "SEO",
     "deadline": "2025-06-18",
     "budget": 350,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid": 8
+  },
+  {
+    "id": 3,
+    "title": "Data Cleaning for CRM Import",
+    "description": "Our customer spreadsheet contains duplicate entries, inconsistent formatting, and missing fields. We need help cleaning and formatting this list befor...",
+    "category": "Data Entry",
+    "deadline": "2025-06-19",
+    "budget": 180,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid": 6
+  },
+  {
+    "id": 4,
+    "title": "Translate Legal Document (French to English)",
+    "description": "A 17-page business contract needs to be translated from French to English. The language is legal and formal, so professional experience with legal doc...",
+    "category": "Legal Consulting",
+    "deadline": "2025-06-20",
+    "budget": 400,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid": 5
+  },
+  {
+    "id": 5,
+    "title": "Prepare Monthly Financial Report Template",
+    "description": "We're looking for someone to create a reusable monthly financial report template using Excel or Google Sheets. It should include sections for income, ...",
+    "category": "Data Entry",
+    "deadline": "2025-06-22",
+    "budget": 250,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid": 9
+  },
+  {
+    "id": 6,
+    "title": "Configure Email Automation in Mailchimp",
+    "description": "We need help setting up a welcome sequence and re-engagement campaign in Mailchimp. Emails should be personalized, branded, and mobile-optimized. You...",
+    "category": "Marketing",
+    "deadline": "2025-06-23",
+    "budget": 220,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid": 0
+  },
+  {
+    "id": 7,
+    "title": "Landing Page Redesign",
+    "description": "Our current landing page needs a modern refresh. We're looking for someone skilled in UI/UX to enhance the design and improve conversions.",
+    "category": "Web Design",
+    "deadline": "2025-06-24",
+    "budget": 300,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid":4
+  },
+  {
+    "id": 8,
+    "title": "Social Media Content Calendar",
+    "description": "Create a 30-day social media calendar for Instagram and Facebook with suggested posts, captions, and hashtags.",
+    "category": "Marketing",
+    "deadline": "2025-06-25",
+    "budget": 200,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid":9
+  },
+  {
+    "id": 9,
+    "title": "Custom WordPress Plugin Development",
+    "description": "We need a custom plugin for WordPress to automate user subscriptions and handle payments via Stripe.",
+    "category": "Web Development",
+    "deadline": "2025-06-26",
+    "budget": 500,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid":10
+  },
+  {
+    "id": 10,
+    "title": "Product Label Design",
+    "description": "Design a clean, modern label for our new skincare product line. Experience with cosmetic branding is a plus.",
+    "category": "Graphic Design",
+    "deadline": "2025-06-27",
+    "budget": 280,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid":12
+  },
+  {
+    "id": 11,
+    "title": "Voice Over for Explainer Video",
+    "description": "Need a native English speaker for a friendly and clear voiceover on a 90-second explainer video.",
+    "category": "Audio & Video",
+    "deadline": "2025-06-28",
+    "budget": 150,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)",
+    "bid":8
+  },
+  {
+    "id": 12,
+    "title": "Customer Support Chatbot Script",
+    "description": "Write a conversational chatbot script for handling customer FAQs on our website and Facebook page.",
+    "category": "Writing",
+    "deadline": "2025-06-29",
+    "budget": 120,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+  },
+  {
+    "id": 13,
+    "title": "Mobile App UI Audit",
+    "description": "Review our mobile app’s UI and suggest improvements for better usability and user retention.",
+    "category": "UI/UX Design",
+    "deadline": "2025-06-30",
+    "budget": 275,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+  },
+  {
+    "id": 14,
+    "title": "Logo Animation",
+    "description": "Animate our logo for use in video intros and social media posts. Must be delivered in MP4 and transparent GIF formats.",
+    "category": "Animation",
+    "deadline": "2025-07-01",
+    "budget": 180,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+  },
+  {
+    "id": 15,
+    "title": "Online Course Slide Design",
+    "description": "Design a visually engaging slide deck template for our online course (around 30 slides).",
+    "category": "Presentation Design",
+    "deadline": "2025-07-02",
+    "budget": 260,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+  },
+  {
+    "id": 16,
+    "title": "Newsletter Design & Setup",
+    "description": "Design a modern email newsletter and set it up on Mailchimp. Should be mobile-friendly and editable for future campaigns.",
+    "category": "Graphic Design",
+    "deadline": "2025-07-03",
+    "budget": 210,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+  },
+  {
+    "id": 17,
+    "title": "Inventory Management Sheet",
+    "description": "Create a spreadsheet (Google Sheets or Excel) for tracking stock, sales, and restock alerts for a small business.",
+    "category": "Data Entry",
+    "deadline": "2025-07-04",
+    "budget": 190,
+    "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
+  },
+  {
+    "id": 18,
+    "title": "Technical SEO Fixes",
+    "description": "Fix crawl errors, broken links, and improve site speed performance using best SEO practices.",
+    "category": "SEO",
+    "deadline": "2025-07-05",
+    "budget": 310,
     "post": "abdullahil baki (abdullahalbaqi00@gmail.com)"
   }
 ]

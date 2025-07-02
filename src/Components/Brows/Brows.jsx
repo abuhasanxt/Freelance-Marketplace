@@ -22,7 +22,7 @@ const Brows = ({ singleCard }) => {
           <p className="card-title">
             <FaDollarSign /> Budget: {budget}
           </p>
-          <Link to={`/details/${id}`} className="card-actions justify-end">
+          <Link to={`/brows/${id}`} className="card-actions justify-end">
             <button className="btn btn-primary">Details</button>
           </Link>
         </div>
