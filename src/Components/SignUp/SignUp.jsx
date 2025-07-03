@@ -3,6 +3,8 @@ import React, { use } from "react";
 import { Link } from "react-router-dom";
 import { AuthContext } from "../../Context/AuthContext";
 import { useNavigate } from "react-router";
+import { updateProfile } from "firebase/auth";
+import { auth } from "../../firebase.init";
 
 const SignUp = () => {
   const { createUser } = use(AuthContext);
@@ -20,6 +22,12 @@ const SignUp = () => {
       .then((result) => {
         console.log(result);
         navigate("/");
+        const profile = {
+          displayName: name,
+          photoURL: photo,
+        };
+
+        updateProfile(auth.currentUser, profile);
       })
       .catch((error) => {
         console.log(error);

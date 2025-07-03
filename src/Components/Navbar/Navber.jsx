@@ -1,70 +1,3 @@
-// import React, { useState } from "react";
-// import logo from "./../../assets/download.jpg";
-// import { NavLink } from "react-router";
-// import "./navBar.css"
-
-// const Navber = () => {
-//   const [darkMode, setDarkMode] = useState(false);
-
-//   const toggleDarkMode = () => {
-//     setDarkMode(!darkMode);
-//     document.documentElement.classList.toggle('dark');
-//   };
-
-//   const links = (
-//     <>
-//       <li>
-//         <NavLink to="/">Home</NavLink>{" "}
-//       </li>
-//       <li>
-//         <NavLink to="/addTask">Add Task</NavLink>{" "}
-//       </li>
-//       <li>
-//         <NavLink to="/brows">Browse Tasks</NavLink>{" "}
-//       </li>
-//       <li>
-//         <NavLink to="/My Posted Task">Add Task</NavLink>{" "}
-//       </li>
-//     </>
-//   );
-//   return (
-//     <div>
-//       <div className="navbar bg-base-100 shadow-sm">
-//         <div className="navbar-start">
-//           <div className="dropdown">
-//             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
-//               <img className="w-20" src={logo} alt="" />
-//             </div>
-//             <ul
-//               tabIndex={0}
-//               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
-//             >
-//               {links}
-//             </ul>
-//           </div>
-//           <img className="hidden lg:block w-15" src={logo} alt="" />
-//           <a className="btn btn-ghost text-xl">Freelancer Marketplace</a>
-//         </div>
-//         <div className="navbar-center hidden lg:flex">
-//           <ul className="menu menu-horizontal px-1">{links}</ul>
-//         </div>
-//         <div className="navbar-end">
-//           {/* Dark Mode Toggle */}
-//          <button
-//           onClick={toggleDarkMode}
-//           className="border-2 border-dashed px-3 py-1 rounded-full flex items-center gap-1"
-//         >
-//           🌙 Dark
-//         </button>
-//           <a className="btn">Login</a>
-//         </div>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default Navber;
-
 import React, { useState, useEffect, use } from "react";
 import logo from "./../../assets/download.jpg";
 import { NavLink } from "react-router-dom";
@@ -168,14 +101,26 @@ const Navber = () => {
         </button>
 
         {/* Login Button */}
-        <div>
+        <div className="navbar-end">
           {user ? (
             <>
-            <span>{user.email}</span>
-            <a onClick={handleSignOut} className="btn btn-sm">SingOut</a>
+              <img
+                src={user.photoURL}
+                title={user.displayName}
+                alt="user"
+                className="w-12 h-12 rounded-full cursor-pointer"
+              />
+
+              <Link to="/login">
+                <button onClick={handleSignOut} className="btn">
+                  Sign Out
+                </button>
+              </Link>
             </>
           ) : (
-            <Link className="btn" to="/login">Login</Link>
+            <Link to="/login">
+              <button className="btn">Login</button>
+            </Link>
           )}
         </div>
       </div>

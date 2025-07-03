@@ -17,7 +17,7 @@ const Login = () => {
     // login user
     signInUser(email, password)
       .then((result) => {
-        console.log(result);
+        console.log(result.user);
 
         navigate(location?.state || "/");
       })
