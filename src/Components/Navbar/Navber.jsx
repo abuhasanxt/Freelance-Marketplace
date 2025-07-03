@@ -74,8 +74,18 @@ import { AuthContext } from "../../Context/AuthContext";
 
 const Navber = () => {
   const [darkMode, setDarkMode] = useState(false);
-  const userInfo=use(AuthContext)
-  console.log("nav",userInfo);
+  const { user, singOutUser } = use(AuthContext);
+  console.log("nav", user);
+
+  const handleSignOut = () => {
+    singOutUser()
+      .then(() => {
+        console.log("sign out successful");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
 
   // ✅ On first load, check localStorage for saved theme
   useEffect(() => {
@@ -158,9 +168,16 @@ const Navber = () => {
         </button>
 
         {/* Login Button */}
-        <Link to="/login">
-          <a className="btn btn-sm">Login</a>
-        </Link>
+        <div>
+          {user ? (
+            <>
+            <span>{user.email}</span>
+            <a onClick={handleSignOut} className="btn btn-sm">SingOut</a>
+            </>
+          ) : (
+            <Link className="btn" to="/login">Login</Link>
+          )}
+        </div>
       </div>
     </div>
   );
