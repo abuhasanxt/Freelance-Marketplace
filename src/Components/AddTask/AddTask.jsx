@@ -1,11 +1,37 @@
 import React from "react";
 
 const AddTask = () => {
+
+const handleAddTask=(e)=>{
+  e.preventDefault();
+  const form=e.target;
+  const formData=new FormData(form);
+  const newTask=Object.fromEntries(formData.entries())
+  console.log(newTask);
+
+
+
+// send task data to the server
+fetch('http://localhost:3000/addTask',{
+  method:'POST',
+  headers:{
+    'content-type':'application/json'
+  },
+  body:JSON.stringify(newTask)
+})
+.then(res=>res.json())
+.then(data=>{
+  console.log('after adding task to db',data);
+})
+
+
+}
+
   return (
     <div className="min-h-screen bg-gray-200 mt-10 flex items-center justify-center">
       <div className="bg-white p-8 rounded-2xl shadow-xl w-full max-w-xl">
         <h2 className="text-2xl font-bold text-center mb-6">Add a New Task</h2>
-        <form className="space-y-4 fieldset text-xl">
+        <form onSubmit={handleAddTask} className="space-y-4 fieldset text-xl">
           <label className="label">Task Title</label>
           <input
             type="text"
