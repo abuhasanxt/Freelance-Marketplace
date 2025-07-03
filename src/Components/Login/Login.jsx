@@ -2,29 +2,40 @@ import React, { use } from "react";
 import { FcGoogle } from "react-icons/fc";
 import { Link } from "react-router-dom";
 import { AuthContext } from "../../Context/AuthContext";
+import { useLocation, useNavigate } from "react-router";
 const Login = () => {
-
-const {signInUser}=use(AuthContext)
+  const { signInUser, googleSingIn } = use(AuthContext);
+  const navigate = useNavigate();
+  const location = useLocation();
 
   const handleLogin = (e) => {
-
-
     e.preventDefault();
-    const email=e.target.email.value;
-    const password =e.target.password.value;
-    console.log(email,password);
+    const email = e.target.email.value;
+    const password = e.target.password.value;
+    console.log(email, password);
 
+    // login user
+    signInUser(email, password)
+      .then((result) => {
+        console.log(result);
 
-    // login user 
-signInUser(email,password)
-.then(result=>{
-  console.log(result);
-})
-.catch(error=>{
-  console.log(error);
-})
+        navigate(location?.state || "/");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
   };
 
+  const handleGoogleLogin = () => {
+    googleSingIn()
+      .then((result) => {
+        console.log(result);
+        navigate(location?.state || "/");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
   return (
     <div className="min-h-screen mt-10 bg-gray-200 flex items-center justify-center px-4">
       <div className="bg-white p-8 rounded-2xl shadow-xl w-full max-w-sm">
@@ -64,7 +75,10 @@ signInUser(email,password)
           <hr className="flex-grow border-gray-300" />
         </div>
 
-        <button className="w-full bg-gray-100 text-black flex items-center justify-center gap-2 py-2 rounded-full hover:bg-gray-200">
+        <button
+          onClick={handleGoogleLogin}
+          className="w-full bg-gray-100 text-black flex items-center justify-center gap-2 py-2 rounded-full hover:bg-gray-200"
+        >
           <FcGoogle className="text-xl" />
           Continue with Google
         </button>

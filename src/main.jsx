@@ -27,9 +27,11 @@ const router = createBrowserRouter([
       },
       {
         path: "addTask",
-        element:<PrivateRoute>
-          <AddTask></AddTask>
-        </PrivateRoute>
+        element: (
+          <PrivateRoute>
+            <AddTask></AddTask>
+          </PrivateRoute>
+        ),
       },
       {
         path: "brows",
@@ -49,9 +51,11 @@ const router = createBrowserRouter([
       },
       {
         path: "brows/:id",
-        element:<PrivateRoute>
-          <Details></Details>
-        </PrivateRoute>
+        element: (
+          <PrivateRoute>
+            <Details></Details>
+          </PrivateRoute>
+        ),
       },
     ],
   },

@@ -1,11 +1,12 @@
 import React, { use } from "react";
-import { FcGoogle } from "react-icons/fc";
+
 import { Link } from "react-router-dom";
 import { AuthContext } from "../../Context/AuthContext";
+import { useNavigate } from "react-router";
 
 const SignUp = () => {
   const { createUser } = use(AuthContext);
-
+  const navigate = useNavigate();
   const handleSignUp = (e) => {
     e.preventDefault();
     const name = e.target.name.value;
@@ -18,11 +19,13 @@ const SignUp = () => {
     createUser(email, password)
       .then((result) => {
         console.log(result);
+        navigate("/");
       })
       .catch((error) => {
         console.log(error);
       });
   };
+
   return (
     <div className="min-h-screen mt-10 bg-gray-200 flex items-center justify-center px-4">
       <div className="bg-white p-8 rounded-2xl shadow-xl w-full max-w-sm">
@@ -73,17 +76,6 @@ const SignUp = () => {
             Register
           </button>
         </form>
-
-        <div className="flex items-center my-4">
-          <hr className="flex-grow border-gray-300" />
-          <span className="mx-2 text-gray-500">OR</span>
-          <hr className="flex-grow border-gray-300" />
-        </div>
-
-        <button className="w-full bg-gray-100 text-black flex items-center justify-center gap-2 py-2 rounded-full hover:bg-gray-200">
-          <FcGoogle className="text-xl" />
-          Continue with Google
-        </button>
 
         <p className="text-center mt-4 text-sm text-gray-600">
           Already have an account?{" "}
