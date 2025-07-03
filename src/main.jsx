@@ -13,6 +13,7 @@ import Login from "./Components/Login/Login.jsx";
 import SignUp from "./Components/SignUp/SignUp.jsx";
 import Details from "./Components/Details/Details.jsx";
 import AuthProvider from "./Context/AuthProvider.jsx";
+import PrivateRoute from "./Routes/PrivateRoute.jsx";
 
 const router = createBrowserRouter([
   {
@@ -26,7 +27,9 @@ const router = createBrowserRouter([
       },
       {
         path: "addTask",
-        Component: AddTask,
+        element:<PrivateRoute>
+          <AddTask></AddTask>
+        </PrivateRoute>
       },
       {
         path: "brows",
@@ -46,7 +49,9 @@ const router = createBrowserRouter([
       },
       {
         path: "brows/:id",
-        Component: Details,
+        element:<PrivateRoute>
+          <Details></Details>
+        </PrivateRoute>
       },
     ],
   },
