@@ -1,31 +1,39 @@
 import React from "react";
+import Swal from "sweetalert2";
 
 const AddTask = () => {
+  const handleAddTask = (e) => {
+    e.preventDefault();
+    const form = e.target;
+    const formData = new FormData(form);
+    const newTask = Object.fromEntries(formData.entries());
+    console.log(newTask);
 
-const handleAddTask=(e)=>{
-  e.preventDefault();
-  const form=e.target;
-  const formData=new FormData(form);
-  const newTask=Object.fromEntries(formData.entries())
-  console.log(newTask);
+    // send task data to the server
+    fetch("http://localhost:3000/addTask", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+      },
+      body: JSON.stringify(newTask),
+    })
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.insertedId) {
+          console.log("after adding task to db", data);
 
+          Swal.fire({
+            position: "top-end",
+            icon: "success",
+            title: "Task added successfully",
+            showConfirmButton: false,
+            timer: 1500,
+          });
 
-
-// send task data to the server
-fetch('http://localhost:3000/addTask',{
-  method:'POST',
-  headers:{
-    'content-type':'application/json'
-  },
-  body:JSON.stringify(newTask)
-})
-.then(res=>res.json())
-.then(data=>{
-  console.log('after adding task to db',data);
-})
-
-
-}
+          // form.reset
+        }
+      });
+  };
 
   return (
     <div className="min-h-screen bg-gray-200 mt-10 flex items-center justify-center">
@@ -89,7 +97,7 @@ fetch('http://localhost:3000/addTask',{
             <input
               type="email"
               name="email"
-             placeholder="Your email"
+              placeholder="Your email"
               className="w-1/2 border border-gray-300 rounded-full px-4 py-2 focus:outline-none"
             />
           </div>

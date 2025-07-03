@@ -39,6 +39,7 @@ const router = createBrowserRouter([
       },
       {
         path: "myPostedTasks",
+        loader:()=>fetch('http://localhost:3000/addTask'),
         Component: PostTask,
       },
       {

@@ -1,7 +1,9 @@
 import React from 'react';
-import { Link } from 'react-router';
+import { Link, useLoaderData } from 'react-router';
 
 const PostTask = () => {
+    const tasks=useLoaderData();
+    console.log(tasks);
     return (
         <div className='text-center min-h-screen  bg-gray-200 flex flex-col mt-10 items-center justify-center'>
             <h1 className='text-2xl font-bold'>You have not posted any tasks yet. Start by adding a new task!</h1>
