@@ -19,7 +19,7 @@ const Task = ({ task, tasks, setTasks }) => {
       if (result.isConfirmed) {
         //  start deleting the task
 
-        fetch(`http://localhost:3000/addTask/${_id}`, {
+        fetch(`https://cat-free-graphs.vercel.app/addTask/${_id}`, {
           method: "DELETE",
         })
           .then((res) => res.json())

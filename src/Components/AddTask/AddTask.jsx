@@ -12,7 +12,7 @@ const AddTask = () => {
     console.log(newTask);
 
     // send task data to the server
-    fetch("http://localhost:3000/addTask", {
+    fetch("https://cat-free-graphs.vercel.app/addTask", {
       method: "POST",
       headers: {
         "content-type": "application/json",

@@ -41,7 +41,7 @@ const router = createBrowserRouter([
       },
       {
         path: "myPostedTasks",
-        loader: () => fetch("http://localhost:3000/addTask"),
+        loader: () => fetch("https://cat-free-graphs.vercel.app/addTask"),
         Component: PostTask,
       },
       {
@@ -54,12 +54,12 @@ const router = createBrowserRouter([
       },
       {
         path:'update/:id',
-        loader:({params})=>fetch(`http://localhost:3000/addTask/${params.id}`),
+        loader:({params})=>fetch(`https://cat-free-graphs.vercel.app/addTask/${params.id}`),
         Component:Update
       },
       {
         path: "taskDetail/:id",
-        loader: ({params}) => fetch(`http://localhost:3000/addTask/${params.id}`),
+        loader: ({params}) => fetch(`https://cat-free-graphs.vercel.app/addTask/${params.id}`),
         Component: TaskDetails,
       },
       {

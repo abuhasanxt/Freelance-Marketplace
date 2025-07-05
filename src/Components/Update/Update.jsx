@@ -15,7 +15,7 @@ const Update = () => {
     const updatedTask = Object.fromEntries(formData.entries());
     console.log(updatedTask);
     // sent updated task  to the database
-    fetch(`http://localhost:3000/addTask/${_id}`, {
+    fetch(`https://cat-free-graphs.vercel.app/addTask/${_id}`, {
       method: "PUT",
       headers: {
         "content-type": "application/json",
