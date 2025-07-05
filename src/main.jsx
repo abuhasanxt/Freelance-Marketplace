@@ -42,7 +42,11 @@ const router = createBrowserRouter([
       {
         path: "myPostedTasks",
         loader: () => fetch("https://cat-free-graphs.vercel.app/addTask"),
-        Component: PostTask,
+        element: (
+          <PrivateRoute>
+            <PostTask></PostTask>
+          </PrivateRoute>
+        ),
       },
       {
         path: "login",
