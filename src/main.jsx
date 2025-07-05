@@ -14,6 +14,7 @@ import SignUp from "./Components/SignUp/SignUp.jsx";
 import Details from "./Components/Details/Details.jsx";
 import AuthProvider from "./Context/AuthProvider.jsx";
 import PrivateRoute from "./Routes/PrivateRoute.jsx";
+import TaskDetails from "./Components/TaskDetails/TaskDetails.jsx";
 
 const router = createBrowserRouter([
   {
@@ -39,7 +40,7 @@ const router = createBrowserRouter([
       },
       {
         path: "myPostedTasks",
-        loader:()=>fetch('http://localhost:3000/addTask'),
+        loader: () => fetch("http://localhost:3000/addTask"),
         Component: PostTask,
       },
       {
@@ -49,6 +50,11 @@ const router = createBrowserRouter([
       {
         path: "signUp",
         Component: SignUp,
+      },
+      {
+        path: "taskDetail",
+        loader: () => fetch("http://localhost:3000/addTask"),
+        Component: TaskDetails,
       },
       {
         path: "brows/:id",

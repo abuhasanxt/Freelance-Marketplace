@@ -48,6 +48,14 @@ const AddTask = () => {
             className="w-full border border-gray-300 rounded-full px-4 py-2 focus:outline-none"
             required
           />
+          <label className="label">Photo URL </label>
+          <input
+            type="text"
+            name="photo"
+            placeholder="Your Photo URL"
+            className="w-full border border-gray-300 rounded-full px-4 py-2 focus:outline-none"
+            required
+          />
 
           <label className="label">Category</label>
           <select
@@ -62,14 +70,6 @@ const AddTask = () => {
             <option value="Writing">Writing</option>
             <option value="Marketing">Marketing</option>
           </select>
-          <label className="label">Description</label>
-          <textarea
-            name="description"
-            placeholder="Briefly describe what needs to be done"
-            className="w-full border border-gray-300 rounded-2xl px-4 py-3 focus:outline-none"
-            rows="4"
-            required
-          />
 
           <div className="flex gap-4">
             <input
