@@ -1,7 +1,9 @@
 import React from "react";
+import { useNavigate } from "react-router";
 import Swal from "sweetalert2";
 
 const AddTask = () => {
+  const navigate = useNavigate();
   const handleAddTask = (e) => {
     e.preventDefault();
     const form = e.target;
@@ -30,8 +32,9 @@ const AddTask = () => {
             timer: 1500,
           });
 
-          // form.reset
+          form.reset;
         }
+        navigate("/myPostedTasks");
       });
   };
 

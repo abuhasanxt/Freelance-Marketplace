@@ -1,9 +1,10 @@
 import React from "react";
-import { useLoaderData } from "react-router";
+import { useLoaderData, useNavigate } from "react-router";
 import Swal from "sweetalert2";
 
 const Update = () => {
-  const { name, photo, title, category, deadline, budget, email,_id } =
+  const navigate = useNavigate();
+  const { name, photo, title, category, deadline, budget, email, _id } =
     useLoaderData();
 
   const handleUpdateTask = (e) => {
@@ -14,24 +15,25 @@ const Update = () => {
     const updatedTask = Object.fromEntries(formData.entries());
     console.log(updatedTask);
     // sent updated task  to the database
-    fetch(`http://localhost:3000/addTask/${_id}`,{
-        method:'PUT',
-        headers:{
-            'content-type':'application/json'
-        },
-        body:JSON.stringify(updatedTask)
+    fetch(`http://localhost:3000/addTask/${_id}`, {
+      method: "PUT",
+      headers: {
+        "content-type": "application/json",
+      },
+      body: JSON.stringify(updatedTask),
     })
       .then((res) => res.json())
       .then((data) => {
         if (data.modifiedCount) {
-            Swal.fire({
-  position: "top-end",
-  icon: "success",
-  title: "task update successfully",
-  showConfirmButton: false,
-  timer: 1500
-});
+          Swal.fire({
+            position: "top-end",
+            icon: "success",
+            title: "task update successfully",
+            showConfirmButton: false,
+            timer: 1500,
+          });
         }
+        navigate("/myPostedTasks");
       });
   };
   return (

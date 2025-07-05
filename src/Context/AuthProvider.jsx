@@ -37,14 +37,7 @@ const AuthProvider = ({ children }) => {
     return signOut(auth);
   };
 
-  //   onAuthStateChanged(auth,(currentUser)=>{
-  // if (currentUser) {
-  //     console.log('has current user',currentUser);
-  // }
-  // else{
-  //     console.log('current user',currentUser);
-  // }
-  //   })
+
 
   useEffect(() => {
     const unSubscribe = onAuthStateChanged(auth, (currentUser) => {
