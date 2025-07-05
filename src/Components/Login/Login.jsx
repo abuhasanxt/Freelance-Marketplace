@@ -37,7 +37,6 @@ const Login = () => {
     googleSingIn()
       .then((result) => {
         console.log(result);
-
         Swal.fire({
           position: "top-end",
           icon: "success",
@@ -45,7 +44,6 @@ const Login = () => {
           showConfirmButton: false,
           timer: 1500,
         });
-
         navigate(location?.state || "/");
       })
       .catch((error) => {
@@ -53,8 +51,8 @@ const Login = () => {
       });
   };
   return (
-    <div className="min-h-screen mt-10 bg-gray-200 flex items-center justify-center px-4">
-      <div className="bg-white p-8 rounded-2xl shadow-xl w-full max-w-sm">
+    <div className="min-h-screen mt-10 bg-gray-200 flex items-center justify-center dark:bg-gray-900 dark:text-white px-4">
+      <div className="p-8 rounded-2xl shadow-xl w-full max-w-sm">
         <h2 className="text-2xl font-bold text-center mb-6">Welcome back</h2>
 
         <form onSubmit={handleLogin} className="fieldset text-xl">

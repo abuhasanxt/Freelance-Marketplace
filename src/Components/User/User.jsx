@@ -4,7 +4,7 @@ const User = ({ singleUser }) => {
   const { name, title, photo, testimonial } = singleUser;
   return (
     <div>
-      <div className="card bg-base-100 w-96 shadow-sm">
+      <div className="card bg-base-100 w-96 shadow-sm dark:bg-gray-900 dark:text-white">
    
          <figure className=" avatar rounded-full">
           <img

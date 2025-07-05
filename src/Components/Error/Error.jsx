@@ -1,10 +1,10 @@
 import React from 'react';
-import eror from '../../../src/assets/images.jpg'
+import error from '../../../src/assets/images.jpg'
 
 const Error = () => {
     return (
         <div className='max-w-md mx-auto mt-20'>
-            <img src={eror} alt="" />
+            <img src={error} alt="" />
         </div>
     );
 };

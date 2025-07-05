@@ -3,7 +3,7 @@ import Question from "../Question/Question";
 
 const Questions = ({ data }) => {
   return (
-    <div className="bg-gray-300 py-5 my-5">
+    <div className="bg-gray-300 py-5 my-5 dark:bg-gray-900 dark:text-white">
       <h2 className="text-2xl font-bold text-center my-2">
         Frequently Asked Questions
       </h2>

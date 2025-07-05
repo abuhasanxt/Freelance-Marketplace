@@ -22,7 +22,7 @@ const Details = () => {
   };
   return (
     <div>
-      <div className=" bg-base-100 mt-10 shadow-sm">
+      <div className=" bg-base-100 mt-10 shadow-sm dark:bg-gray-900 dark:text-white">
         <div className="card-body space-y-2">
           <h2 className="text-5xl font-bold text-center">{title}</h2>
 

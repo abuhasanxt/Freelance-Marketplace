@@ -5,6 +5,7 @@ import { AuthContext } from "../../Context/AuthContext";
 import { useNavigate } from "react-router";
 import { updateProfile } from "firebase/auth";
 import { auth } from "../../firebase.init";
+import Swal from "sweetalert2";
 
 const SignUp = () => {
   const { createUser } = use(AuthContext);
@@ -21,6 +22,13 @@ const SignUp = () => {
     createUser(email, password)
       .then((result) => {
         console.log(result);
+        Swal.fire({
+  position: "top-end",
+  icon: "success",
+  title: "Your account create has been successfully",
+  showConfirmButton: false,
+  timer: 1500
+});
         navigate("/");
         const profile = {
           displayName: name,
@@ -35,8 +43,8 @@ const SignUp = () => {
   };
 
   return (
-    <div className="min-h-screen mt-10 bg-gray-200 flex items-center justify-center px-4">
-      <div className="bg-white p-8 rounded-2xl shadow-xl w-full max-w-sm">
+    <div className="min-h-screen mt-10 bg-gray-200 flex items-center justify-center dark:bg-gray-900 dark:text-white px-4">
+      <div className=" p-8 rounded-2xl shadow-xl w-full max-w-sm">
         <h2 className="text-2xl font-bold text-center mb-6">
           Create an Account
         </h2>

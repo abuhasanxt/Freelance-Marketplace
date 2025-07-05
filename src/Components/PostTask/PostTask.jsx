@@ -7,7 +7,7 @@ const PostTask = () => {
   const initialTasks = useLoaderData();
   const [tasks, setTasks] = useState(initialTasks);
   return (
-    <div className="text-center min-h-screen  bg-gray-200  mt-10">
+    <div className="text-center min-h-screen dark:bg-gray-900 dark:text-white  bg-gray-200  mt-10">
       {tasks && tasks.length > 0 ? (
         <div className="grid grid-cols-1 px-5 md:grid-cols-2 gap-6">
           {tasks.map((task) => (
