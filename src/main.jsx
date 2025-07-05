@@ -52,7 +52,7 @@ const router = createBrowserRouter([
         Component: SignUp,
       },
       {
-        path: "taskDetail",
+        path: "taskDetail/:id",
         loader: () => fetch("http://localhost:3000/addTask"),
         Component: TaskDetails,
       },

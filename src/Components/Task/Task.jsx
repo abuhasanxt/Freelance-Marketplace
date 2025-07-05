@@ -17,16 +17,21 @@ const Task = ({ task }) => {
       confirmButtonText: "Yes, delete it!",
     }).then((result) => {
       if (result.isConfirmed) {
-//  start deleting the task
+        //  start deleting the task
 
-
-
-
-        // Swal.fire({
-        //   title: "Deleted!",
-        //   text: "Your file has been deleted.",
-        //   icon: "success",
-        // });
+        fetch(`http://localhost:3000/addTask/${_id}`, {
+          method: "DELETE",
+        })
+          .then((res) => res.json())
+          .then((data) => {
+            if (data.deletedCount) {
+              Swal.fire({
+                title: "Deleted!",
+                text: "Your file has been deleted.",
+                icon: "success",
+              });
+            }
+          });
       }
     });
   };
@@ -48,7 +53,7 @@ const Task = ({ task }) => {
           <h2 className="card-title">Deadline: {deadline}</h2>
 
           <div className="flex gap-2">
-            <Link to="/taskDetail">
+            <Link to={`/taskDetail/${_id}`}>
               <button className="btn join-item text-xl">
                 <GrView />
               </button>
