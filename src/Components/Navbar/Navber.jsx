@@ -4,6 +4,7 @@ import { NavLink } from "react-router-dom";
 import "./navBar.css";
 import { Link } from "react-router";
 import { AuthContext } from "../../Context/AuthContext";
+import Swal from "sweetalert2";
 
 const Navber = () => {
   const [darkMode, setDarkMode] = useState(false);
@@ -13,7 +14,13 @@ const Navber = () => {
   const handleSignOut = () => {
     singOutUser()
       .then(() => {
-        console.log("sign out successful");
+        Swal.fire({
+          position: "top-end",
+          icon: "success",
+          title: "Sing Out Successful",
+          showConfirmButton: false,
+          timer: 1500,
+        });
       })
       .catch((error) => {
         console.log(error);

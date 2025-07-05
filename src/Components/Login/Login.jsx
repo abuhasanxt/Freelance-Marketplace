@@ -3,6 +3,7 @@ import { FcGoogle } from "react-icons/fc";
 import { Link } from "react-router-dom";
 import { AuthContext } from "../../Context/AuthContext";
 import { useLocation, useNavigate } from "react-router";
+import Swal from "sweetalert2";
 const Login = () => {
   const { signInUser, googleSingIn } = use(AuthContext);
   const navigate = useNavigate();
@@ -18,7 +19,13 @@ const Login = () => {
     signInUser(email, password)
       .then((result) => {
         console.log(result.user);
-
+        Swal.fire({
+          position: "top-end",
+          icon: "success",
+          title: "Login Successful",
+          showConfirmButton: false,
+          timer: 1500,
+        });
         navigate(location?.state || "/");
       })
       .catch((error) => {
@@ -30,6 +37,15 @@ const Login = () => {
     googleSingIn()
       .then((result) => {
         console.log(result);
+
+        Swal.fire({
+          position: "top-end",
+          icon: "success",
+          title: "Login Successful",
+          showConfirmButton: false,
+          timer: 1500,
+        });
+
         navigate(location?.state || "/");
       })
       .catch((error) => {
