@@ -40,7 +40,7 @@ const Task = ({ task, tasks, setTasks }) => {
     });
   };
   return (
-    <div className="card bg-base-100 dark:bg-gray-900 dark:text-white w-96 shadow-sm my-5">
+    <div className="card bg-base-100 dark:bg-gray-900 dark:text-white w-full shadow-sm my-5">
       <figure>
         <img src={photo} alt="photo" />
       </figure>

@@ -9,7 +9,7 @@ const TaskDetails = () => {
       <div className="text-center min-h-screen  bg-gray-200 dark:bg-gray-900 dark:text-white flex flex-col mt-10 items-center justify-center">
         <h1 className="text-2xl font-bold">Task Details</h1>
 
-        <div className="card bg-base-100 w-96 shadow-sm dark:bg-gray-900 dark:text-white my-5">
+        <div className="card bg-base-100 w-full shadow-sm dark:bg-gray-900 dark:text-white my-5">
           <figure>
             <img src={photo} alt="photo" />
           </figure>
