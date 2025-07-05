@@ -15,6 +15,7 @@ import Details from "./Components/Details/Details.jsx";
 import AuthProvider from "./Context/AuthProvider.jsx";
 import PrivateRoute from "./Routes/PrivateRoute.jsx";
 import TaskDetails from "./Components/TaskDetails/TaskDetails.jsx";
+import Update from "./Components/Update/Update.jsx";
 
 const router = createBrowserRouter([
   {
@@ -50,6 +51,11 @@ const router = createBrowserRouter([
       {
         path: "signUp",
         Component: SignUp,
+      },
+      {
+        path:'update/:id',
+        loader:({params})=>fetch(`http://localhost:3000/addTask/${params.id}`),
+        Component:Update
       },
       {
         path: "taskDetail/:id",

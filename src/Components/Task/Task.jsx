@@ -3,7 +3,7 @@ import { GrView } from "react-icons/gr";
 import { MdDelete, MdEdit } from "react-icons/md";
 import { Link } from "react-router";
 import Swal from "sweetalert2";
-const Task = ({ task }) => {
+const Task = ({ task, tasks, setTasks }) => {
   const { photo, name, title, email, category, budget, deadline, _id } = task;
   const handleDelete = (_id) => {
     console.log(_id);
@@ -30,6 +30,10 @@ const Task = ({ task }) => {
                 text: "Your file has been deleted.",
                 icon: "success",
               });
+
+              // remove the task from the state
+              const remainingTasks = tasks.filter((tas) => tas._id !== _id);
+              setTasks(remainingTasks);
             }
           });
       }
@@ -64,9 +68,11 @@ const Task = ({ task }) => {
             >
               <MdDelete />
             </button>
-            <button className="btn join-item text-xl">
-              <MdEdit />
-            </button>
+            <Link to={`/update/${_id}`}>
+              <button className="btn join-item text-xl">
+                <MdEdit />
+              </button>
+            </Link>
           </div>
         </div>
       </div>

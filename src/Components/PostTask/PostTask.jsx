@@ -1,11 +1,11 @@
-import React from "react";
+import React, { useState } from "react";
 import Task from "../Task/Task";
 import { Link } from "react-router";
 import { useLoaderData } from "react-router";
 
 const PostTask = () => {
-  const tasks = useLoaderData();
-
+  const initialTasks = useLoaderData();
+  const [tasks, setTasks] = useState(initialTasks);
   return (
     <div className="text-center min-h-screen  bg-gray-200  mt-10">
       <h1 className="text-2xl font-bold">
@@ -18,7 +18,12 @@ const PostTask = () => {
       </Link>
       <div className="grid grid-cols-1 px-5 md:grid-cols-2 gap-6">
         {tasks.map((task) => (
-          <Task key={task._id} task={task}></Task>
+          <Task
+            tasks={tasks}
+            setTasks={setTasks}
+            key={task._id}
+            task={task}
+          ></Task>
         ))}
       </div>
     </div>
